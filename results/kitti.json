@@ -1,0 +1,103 @@
+{
+ "runs": 50,
+ "outages": [
+  [
+   25.0,
+   45.0
+  ],
+  [
+   65.0,
+   95.0
+  ]
+ ],
+ "gps": {
+  "every": 1.0,
+  "sigma": [
+   2.0,
+   2.0,
+   4.0
+  ],
+  "correlation_time": 30.0
+ },
+ "table": {
+  "GPS only, last fix": {
+   "rmse": 44.440661711562996,
+   "rmse_with_gps": 4.466808363746638,
+   "worst_in_outage": 149.30801398798832,
+   "end_of_outages": [
+    92.70194229277772,
+    149.30801398798837
+   ],
+   "heading_deg": null
+  },
+  "GPS with a motion model, no IMU": {
+   "rmse": 94.32269085340114,
+   "rmse_with_gps": 3.620175330919947,
+   "worst_in_outage": 315.50102140064604,
+   "end_of_outages": [
+    189.89920337989955,
+    315.501021400646
+   ],
+   "heading_deg": null
+  },
+  "IMU only, from a known start": {
+   "rmse": 121.57182598795575,
+   "rmse_with_gps": 140.26750052730256,
+   "worst_in_outage": 183.78431093053976,
+   "end_of_outages": [
+    14.123731651656913,
+    183.78431093053968
+   ],
+   "heading_deg": 0.7210691486159775
+  },
+  "IMU + GPS (error-state Kalman filter)": {
+   "rmse": 15.28989507130381,
+   "rmse_with_gps": 2.956312347716616,
+   "worst_in_outage": 57.95081269032508,
+   "end_of_outages": [
+    40.3949743010573,
+    46.32706915140407
+   ],
+   "heading_deg": 3.1805109494872825
+  },
+  "+ no sliding sideways": {
+   "rmse": 3.2424186282066967,
+   "rmse_with_gps": 2.7164952939964904,
+   "worst_in_outage": 6.480821254834657,
+   "end_of_outages": [
+    4.2118094435417275,
+    4.352125093409772
+   ],
+   "heading_deg": 1.66788418306881
+  },
+  "+ GPS error carried as a state": {
+   "rmse": 2.85263800273834,
+   "rmse_with_gps": 2.413520866240366,
+   "worst_in_outage": 5.958722308674457,
+   "end_of_outages": [
+    3.662328233293652,
+    3.8371779612268035
+   ],
+   "heading_deg": 1.5280060522487755
+  },
+  "+ smoother (offline)": {
+   "rmse": 2.0803915609344603,
+   "rmse_with_gps": 2.0190920595695214,
+   "worst_in_outage": 3.2099057279243017,
+   "end_of_outages": [
+    1.9393635624569712,
+    2.3206331070897352
+   ],
+   "heading_deg": 0.9034997744321781
+  }
+ },
+ "inside_95_ellipse": {
+  "+ no sliding sideways": 0.6835623869801085,
+  "+ GPS error carried as a state": 0.9754068716094032,
+  "+ smoother (offline)": 0.962622061482821
+ },
+ "outliers": {
+  "with the outlier test": 4.186910792085449,
+  "without": 9.900081270820449
+ }
+}
