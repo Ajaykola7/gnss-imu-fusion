@@ -57,7 +57,7 @@ def main(drive=DRIVE, seed=0):
     side.grid(alpha=0.3, which="both")
     figure.tight_layout()
     (ROOT / "docs").mkdir(exist_ok=True)
-    figure.savefig(ROOT / "docs/kitti_run.png", dpi=130)
+    figure.savefig(ROOT / "docs/kitti_run.png", dpi=130, metadata={"Software": None})
     print("wrote docs/kitti_run.png")
 
 
